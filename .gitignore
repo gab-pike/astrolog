@@ -5,3 +5,13 @@ data/
 # Swiss Ephemeris data files — large binaries, downloaded separately
 # from Astrodienst (see README), not ours to redistribute.
 ephe/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.venv/
+
+# Private runtime configuration
+.env
+.env.*
+!.env.example

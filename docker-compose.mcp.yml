@@ -1,0 +1,15 @@
+services:
+  astrolog-mcp:
+    build:
+      context: .
+      dockerfile: Dockerfile.mcp
+
+    container_name: astrolog-mcp
+    restart: unless-stopped
+
+    ports:
+      - "${MCP_BIND_IP:-127.0.0.1}:8767:8767"
+
+    environment:
+      ASTROLOG_API_URL: "${ASTROLOG_API_URL:?Set ASTROLOG_API_URL}"
+      MCP_ALLOWED_HOSTS: "${MCP_ALLOWED_HOSTS:-127.0.0.1:*,localhost:*}"

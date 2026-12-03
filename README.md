@@ -123,3 +123,12 @@ This project is licensed under the AGPL-3.0 — see [LICENSE](LICENSE).
 Astronomical calculations powered by the
 [Swiss Ephemeris](https://www.astro.com/swisseph/) via
 [pyswisseph](https://github.com/astrorigin/pyswisseph), used under the AGPL.
+
+## AI Assistant Integration (MCP)
+
+Astrolog includes an optional Model Context Protocol
+server for AI assistants, including Home Assistant
+conversation agents.
+
+See [MCP documentation](README-MCP.md) for installation,
+configuration, available tools, and security considerations.
